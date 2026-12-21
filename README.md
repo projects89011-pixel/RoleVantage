@@ -1,9 +1,10 @@
 # RoleVantage
-Frontend-only integrated prototype, 15 pages. Extract the ZIP, open the folder in VS Code and serve index.html using Live Server or `python -m http.server 8000` from the project folder. Open localhost:8000 in a browser. No npm installation or backend needed. Static hosting is supported.
+Static HTML/CSS/JavaScript career platform. Publish the contents of this folder to GitHub Pages or use VS Code Live Server.
+Initial administrator: admin@rolevantage.local / RVAdmin2026!
+Use Admin Login to create student accounts or import CSV with email,password headers. Use fictional credentials only. The initial admin credential is public in this distribution; browser-side authentication is not a security boundary. IndexedDB stores accounts, placement files and individual progress in the same browser only. Clearing site data removes changes. No cross-device sync. JSON provides initial accounts and roadmaps. ATS accepts pasted text or TXT/MD; PDF/DOCX must be converted to text first. Scores are heuristic.
 
-All records are stored in IndexedDB; theme in localStorage. Export a JSON backup before clearing browser data. No secure authentication, independent reviewer identity, cloud sync or automated PDF parsing. Company criteria and question content are manually entered. Sample question bank is intentionally small. Readiness weights are proposed, not validated. ATS is simple keyword matching. Do not publish private backups.
-
-Testing: JavaScript syntax and local file references checked; browser interaction, accessibility and client acceptance testing remain required. This is a functional starter implementation, not a production-certified release.
-
-## Temporary student accounts
-Open index.html through VS Code Live Server or GitHub Pages (HTTPS). Register with sample data and a unique demo password of at least eight characters. Logout to switch accounts. Each account has its own IndexedDB state; sessionStorage holds the tab login. Settings exports/restores only the current student's data (not credentials). Old single-user data remains untouched; export it using the old version and import into the desired account. Browser storage is not secure authentication or cloud storage. Do not use real student records. Simultaneous registration in multiple tabs is not supported. GitHub hosts code only.
+## College demo accounts
+College A: admin@rolevantage.local / RVAdmin2026!
+College B: admin.b@rolevantage.local / RVCollegeB2026!
+College C: admin.c@rolevantage.local / RVCollegeC2026!
+Existing unassigned records belong to College A. Each administrator creates students and publishes opportunities for their own college. Test by logging out and switching accounts in the same browser. Browser password managers may override autocomplete hints; disable saved autofill for this site if necessary. This is a local prototype, not secure multi-tenant hosting. Production requires server-side authentication, authorization and shared database storage.

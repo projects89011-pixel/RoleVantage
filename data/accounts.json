@@ -1,0 +1,22 @@
+{
+  "accounts": [
+    {
+      "email": "admin@rolevantage.local",
+      "password": "49d9be0ec05d89fffbb4a03c9c792f1b2453a3c386d459f530649de661562f38",
+      "role": "admin",
+      "college": "College A"
+    },
+    {
+      "email": "admin.b@rolevantage.local",
+      "password": "b5c339be2e8cc1aa0c6f1b48d26988eba8d2e84df896a13ddabb709b40fc1142",
+      "role": "admin",
+      "college": "College B"
+    },
+    {
+      "email": "admin.c@rolevantage.local",
+      "password": "b95eb70b9f0a9c13ff830fb7a23582422bbd4221186a30adbaf3e0c69cb91919",
+      "role": "admin",
+      "college": "College C"
+    }
+  ]
+}

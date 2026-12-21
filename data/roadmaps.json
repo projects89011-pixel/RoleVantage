@@ -1,0 +1,202 @@
+{
+  "Frontend Developer": [
+    "HTML semantics and accessibility",
+    "CSS responsive layouts, Flexbox and Grid",
+    "JavaScript DOM, events, async and fetch",
+    "Git and browser debugging",
+    "React fundamentals and component state",
+    "Build and deploy a responsive portfolio"
+  ],
+  "Backend Developer": [
+    "Python or JavaScript fundamentals",
+    "HTTP, REST APIs and validation",
+    "SQL, schema design and transactions",
+    "Authentication and authorization",
+    "Testing, logging and deployment",
+    "Build a documented CRUD API"
+  ],
+  "Data Analyst": [
+    "Excel formulas and pivot tables",
+    "SQL joins, aggregation and window functions",
+    "Python pandas and data cleaning",
+    "Statistics and exploratory analysis",
+    "Power BI dashboards and storytelling",
+    "Build a business analysis portfolio"
+  ],
+  "Full Stack Developer": [
+    "HTML, CSS and JavaScript",
+    "Frontend framework and routing",
+    "Backend REST API development",
+    "SQL and database modeling",
+    "Testing and security fundamentals",
+    "Deploy an integrated application"
+  ],
+  "Data Scientist": [
+    "Python and NumPy",
+    "Statistics and probability",
+    "Data preparation and visualization",
+    "Supervised and unsupervised learning",
+    "Model evaluation and leakage prevention",
+    "Build a reproducible ML project"
+  ],
+  "QA Engineer": [
+    "Testing fundamentals and test cases",
+    "Bug reporting and regression testing",
+    "API testing and SQL",
+    "Browser automation basics",
+    "CI and test reporting",
+    "Build a test portfolio"
+  ],
+  "Cloud / DevOps Engineer": [
+    "Linux and networking",
+    "Git and shell scripting",
+    "Cloud IAM and compute",
+    "Docker and CI/CD",
+    "Monitoring and infrastructure basics",
+    "Deploy and monitor an application"
+  ],
+  "IT Support Engineer": [
+    "Windows and Linux basics",
+    "Hardware and troubleshooting",
+    "TCP/IP, DNS and DHCP",
+    "Identity and access management",
+    "Ticketing and customer communication",
+    "Practice incident resolution"
+  ],
+  "UI/UX Designer": [
+    "User research",
+    "Information architecture",
+    "Wireframes and prototyping",
+    "Visual hierarchy and accessibility",
+    "Usability testing",
+    "Build a case study"
+  ],
+  "Interview Readiness": [
+    "Research company and job description",
+    "Prepare STAR examples and introduction",
+    "Practice technical and HR questions",
+    "Wear clean, pressed formal or business-appropriate clothing; neat shoes and grooming",
+    "Check documents, travel or video setup",
+    "Practice questions and follow-up etiquette"
+  ],
+  "Mobile App Developer": [
+    "Kotlin or Swift fundamentals",
+    "Mobile UI and navigation",
+    "REST APIs and offline storage",
+    "Permissions and accessibility",
+    "Testing and app publishing",
+    "Build a mobile application"
+  ],
+  "Cybersecurity Analyst": [
+    "Networking and Linux",
+    "Security principles and risk",
+    "Identity and access control",
+    "Log analysis and SIEM",
+    "Incident response and reporting",
+    "Practice in authorized labs"
+  ],
+  "Database Administrator": [
+    "SQL and relational design",
+    "Indexing and query plans",
+    "Backup and recovery",
+    "Access control",
+    "Replication and monitoring",
+    "Practice restoring a database"
+  ],
+  "Data Engineer": [
+    "Python and advanced SQL",
+    "ETL and data modeling",
+    "Data warehouses",
+    "Spark fundamentals",
+    "Pipeline orchestration and quality",
+    "Build a batch data pipeline"
+  ],
+  "Machine Learning Engineer": [
+    "Python and linear algebra",
+    "Model training and evaluation",
+    "Feature pipelines",
+    "Model serving and APIs",
+    "Monitoring and drift",
+    "Deploy a small ML model"
+  ],
+  "Business Analyst": [
+    "Requirements elicitation",
+    "Process mapping",
+    "Excel and SQL",
+    "Stakeholder communication",
+    "Acceptance criteria",
+    "Write a business requirements case study"
+  ],
+  "Product Manager": [
+    "Customer discovery",
+    "Prioritization and roadmaps",
+    "Product metrics",
+    "Experiment design",
+    "Cross-functional communication",
+    "Write a product requirements document"
+  ],
+  "Project Coordinator": [
+    "Scope and milestones",
+    "Scheduling and dependencies",
+    "Risk management",
+    "Agile fundamentals",
+    "Status reporting",
+    "Create a project plan"
+  ],
+  "Network Engineer": [
+    "OSI and TCP/IP",
+    "Subnetting and routing",
+    "Switching and VLANs",
+    "Network security",
+    "Troubleshooting tools",
+    "Build a network lab"
+  ],
+  "Embedded Systems Engineer": [
+    "C and C++",
+    "Microcontrollers",
+    "UART SPI and I2C",
+    "Electronics fundamentals",
+    "Debugging and RTOS basics",
+    "Build a sensor project"
+  ],
+  "Digital Marketing Specialist": [
+    "SEO and content strategy",
+    "Campaign planning",
+    "Analytics and conversion metrics",
+    "Email marketing",
+    "Paid media fundamentals",
+    "Build a campaign report"
+  ],
+  "Technical Writer": [
+    "Audience analysis",
+    "Clear technical writing",
+    "Markdown and documentation tools",
+    "API documentation",
+    "Editing and accessibility",
+    "Create a documentation portfolio"
+  ],
+  "Software Developer": [
+    "Programming fundamentals",
+    "Data structures and algorithms",
+    "Object-oriented design",
+    "Git and code review",
+    "Testing and debugging",
+    "Build a software portfolio"
+  ],
+  "Automation Engineer": [
+    "Python scripting",
+    "APIs and data formats",
+    "Workflow design",
+    "Automated testing",
+    "Logging and error handling",
+    "Build a reliable automation workflow"
+  ],
+  "AI Application Developer": [
+    "Python and API fundamentals",
+    "Prompt design and evaluation",
+    "Retrieval fundamentals",
+    "Privacy and safety",
+    "Application testing",
+    "Build an evaluated AI application"
+  ]
+}

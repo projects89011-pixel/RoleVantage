@@ -5,3 +5,5 @@ export const session = () => sessionStorage.getItem('rv-student');
 const owner = session();
 export async function read() { if (!owner) throw Error('Login required'); return await get('student:' + owner) || {} }
 export async function save(s) { if (!owner || session() !== owner) throw Error('Login required'); return put('student:' + owner, s) }
+
+export async function hash(s){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s))),b=>b.toString(16).padStart(2,'0')).join('')}

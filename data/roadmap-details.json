@@ -1,0 +1,202 @@
+{
+  "Frontend Developer": [
+    "Build semantic forms and navigation; test keyboard access, labels and screen-reader structure.",
+    "Create mobile-first layouts with breakpoints, Flexbox and Grid; reproduce a responsive landing page.",
+    "Implement form validation, event delegation, async requests and loading/error states using a public API.",
+    "Use branches, commits and pull requests; inspect network requests and debug JavaScript in DevTools.",
+    "Build reusable React components, props, hooks and controlled forms; manage loading and error states.",
+    "Publish a responsive portfolio with three projects, accessibility checks, README and live links."
+  ],
+  "Backend Developer": [
+    "Practice functions, collections, exceptions, modules and object-oriented design; build a command-line app.",
+    "Design REST endpoints with HTTP methods, status codes, pagination and input validation; test with an API client.",
+    "Model relational tables, foreign keys, joins, indexes and transactions; write migration scripts.",
+    "Implement password hashing, session or token handling, role checks and secure input validation in a practice app.",
+    "Write unit and integration tests, structured logs and environment configuration; deploy a test service.",
+    "Deliver a CRUD API with database persistence, OpenAPI documentation, tests and deployment instructions."
+  ],
+  "Data Analyst": [
+    "Clean a spreadsheet, use lookup formulas, pivot tables and charts; summarize business KPIs.",
+    "Write joins, CTEs, aggregations and window functions against a sample sales database.",
+    "Use pandas to handle missing values, duplicates, data types and merges; document cleaning decisions.",
+    "Calculate distributions, confidence intervals and correlations; distinguish association from causation.",
+    "Build a Power BI model with relationships, DAX measures, filters and a clear executive dashboard.",
+    "Publish a case study with source data, reproducible analysis, visuals, findings and recommendations."
+  ],
+  "Full Stack Developer": [
+    "Study html, css and javascript. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study frontend framework and routing. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study backend rest api development. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study sql and database modeling. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study testing and security fundamentals. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Deploy an integrated application. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "Data Scientist": [
+    "Study python and numpy. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study statistics and probability. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study data preparation and visualization. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study supervised and unsupervised learning. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study model evaluation and leakage prevention. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Build a reproducible ML project. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "QA Engineer": [
+    "Study testing fundamentals and test cases. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study bug reporting and regression testing. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study api testing and sql. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study browser automation basics. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study ci and test reporting. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Build a test portfolio. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "Cloud / DevOps Engineer": [
+    "Study linux and networking. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study git and shell scripting. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study cloud iam and compute. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study docker and ci/cd. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study monitoring and infrastructure basics. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Deploy and monitor an application. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "IT Support Engineer": [
+    "Study windows and linux basics. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study hardware and troubleshooting. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study tcp/ip, dns and dhcp. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study identity and access management. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study ticketing and customer communication. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Practice incident resolution. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "UI/UX Designer": [
+    "Study user research. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study information architecture. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study wireframes and prototyping. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study visual hierarchy and accessibility. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study usability testing. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Build a case study. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "Interview Readiness": [
+    "Study research company and job description. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study prepare star examples and introduction. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study practice technical and hr questions. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study wear clean, pressed formal or business-appropriate clothing; neat shoes and grooming. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study check documents, travel or video setup. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Practice questions and follow-up etiquette. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "Mobile App Developer": [
+    "Study kotlin or swift fundamentals. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study mobile ui and navigation. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study rest apis and offline storage. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study permissions and accessibility. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study testing and app publishing. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Build a mobile application. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "Cybersecurity Analyst": [
+    "Study networking and linux. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study security principles and risk. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study identity and access control. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study log analysis and siem. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study incident response and reporting. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Practice in authorized labs. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "Database Administrator": [
+    "Study sql and relational design. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study indexing and query plans. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study backup and recovery. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study access control. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study replication and monitoring. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Practice restoring a database. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "Data Engineer": [
+    "Study python and advanced sql. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study etl and data modeling. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study data warehouses. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study spark fundamentals. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study pipeline orchestration and quality. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Build a batch data pipeline. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "Machine Learning Engineer": [
+    "Study python and linear algebra. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study model training and evaluation. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study feature pipelines. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study model serving and apis. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study monitoring and drift. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Deploy a small ML model. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "Business Analyst": [
+    "Study requirements elicitation. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study process mapping. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study excel and sql. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study stakeholder communication. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study acceptance criteria. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Write a business requirements case study. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "Product Manager": [
+    "Study customer discovery. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study prioritization and roadmaps. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study product metrics. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study experiment design. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study cross-functional communication. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Write a product requirements document. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "Project Coordinator": [
+    "Study scope and milestones. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study scheduling and dependencies. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study risk management. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study agile fundamentals. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study status reporting. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Create a project plan. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "Network Engineer": [
+    "Study osi and tcp/ip. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study subnetting and routing. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study switching and vlans. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study network security. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study troubleshooting tools. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Build a network lab. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "Embedded Systems Engineer": [
+    "Study c and c++. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study microcontrollers. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study uart spi and i2c. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study electronics fundamentals. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study debugging and rtos basics. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Build a sensor project. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "Digital Marketing Specialist": [
+    "Study seo and content strategy. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study campaign planning. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study analytics and conversion metrics. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study email marketing. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study paid media fundamentals. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Build a campaign report. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "Technical Writer": [
+    "Study audience analysis. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study clear technical writing. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study markdown and documentation tools. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study api documentation. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study editing and accessibility. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Create a documentation portfolio. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "Software Developer": [
+    "Study programming fundamentals. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study data structures and algorithms. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study object-oriented design. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study git and code review. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study testing and debugging. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Build a software portfolio. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "Automation Engineer": [
+    "Study python scripting. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study apis and data formats. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study workflow design. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study automated testing. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study logging and error handling. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Build a reliable automation workflow. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ],
+  "AI Application Developer": [
+    "Study python and api fundamentals. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study prompt design and evaluation. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study retrieval fundamentals. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study privacy and safety. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Study application testing. Create a small hands-on exercise demonstrating the core concepts; document your approach, expected result and mistakes corrected.",
+    "Build an evaluated AI application. Define requirements, produce a working deliverable, test it against acceptance criteria and write a portfolio case study explaining your decisions and results."
+  ]
+}
