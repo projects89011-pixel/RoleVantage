@@ -1,4 +1,4 @@
-# RoleVantage
+# PAYANAI PATHI
 Static HTML/CSS/JavaScript career platform. Publish the contents of this folder to GitHub Pages or use VS Code Live Server.
 Initial administrator: admin@rolevantage.local / RVAdmin2026!
 Use Admin Login to create student accounts or import CSV with email,password headers. Use fictional credentials only. The initial admin credential is public in this distribution; browser-side authentication is not a security boundary. IndexedDB stores accounts, placement files and individual progress in the same browser only. Clearing site data removes changes. No cross-device sync. JSON provides initial accounts and roadmaps. ATS accepts pasted text or TXT/MD; PDF/DOCX must be converted to text first. Scores are heuristic.
