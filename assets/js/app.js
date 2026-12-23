@@ -4,12 +4,12 @@ let user;try{user=JSON.parse(sessionStorage.getItem('rv-session'))}catch{}
 const accounts=await get('accounts-v2')||[];
 const account=accounts.find(a=>a.email===user?.email&&a.role===user?.role);
 const college=account?.college||'College A';
-if(!user||!accounts.some(a=>a.email===user.email&&a.role===user.role)||(['admin','admin-placements','admin-roadmaps'].includes(page))!==(user.role==='admin')){location.replace('../login.html');await new Promise(()=>{})}
+if(!user||!accounts.some(a=>a.email===user.email&&a.role===user.role)||(['admin','admin-placements'].includes(page))!==(user.role==='admin')){location.replace('../login.html');await new Promise(()=>{})}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const card=(t,b)=>`<section class="card"><h2>${esc(t)}</h2>${b}</section>`;
 const field=(n,l,type='text',required=true)=>`<label>${l}<input name="${n}" type="${type}" autocomplete="${type==='password'?'new-password':'off'}" ${required?'required':''}></label>`;
 const area=(n,l)=>`<label>${l}<textarea name="${n}"></textarea></label>`;
-const nav=user.role==='admin'?{admin:'Student Management','admin-placements':'Placement Management','admin-roadmaps':'Career Roadmap Management'}:{dashboard:'Dashboard',ats:'ATS Analyzer',roadmap:'Career Roadmap',placements:'Placement Tracker'};
+const nav=user.role==='admin'?{admin:'Student Management','admin-placements':'Placement Management'}:{dashboard:'Dashboard',ats:'ATS Analyzer',roadmap:'Career Roadmap',placements:'Placement Tracker'};
 $('nav').innerHTML=Object.entries(nav).map(([k,v])=>`<a class="${k===page?'active':''}" href="${k}.html">${v}</a>`).join('');
 $('identity').textContent=college+' · '+user.email;$('logout').onclick=()=>{sessionStorage.removeItem('rv-session');location.href='../login.html'};$('menu').onclick=()=>document.querySelector('aside').classList.toggle('open');$('theme').onclick=()=>{document.documentElement.dataset.theme=document.documentElement.dataset.theme==='dark'?'light':'dark';localStorage.setItem('payanai-theme',document.documentElement.dataset.theme)};
 let companies=(await get('companies-v2')||[]).filter(c=>(c.college||'College A')===college), key='progress-v2:'+user.email, state=await get(key)||{steps:{},placements:{}};
@@ -52,31 +52,6 @@ function sharedButtons(role){return sharedResources.filter(f=>f.role===role).map
 function resourceButtons(role){return resources(role).map((f,i)=>`<p><button data-resource="${esc(role)}" data-index="${i}">Open ${esc(f.name)}</button> <button data-resource-download="${esc(role)}" data-index="${i}">Download</button></p>`).join('')}
 function wireResources(){app.querySelectorAll('[data-resource]').forEach(b=>b.onclick=()=>{const f=resources(b.dataset.resource)[Number(b.dataset.index)];if(!f)return;const safe=/^(application\/pdf|image\/(png|jpeg|gif|webp)|text\/plain)$/.test(f.blob.type);if(!safe){download(f.blob,f.name);return}const u=URL.createObjectURL(f.blob);const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener noreferrer';a.click();setTimeout(()=>URL.revokeObjectURL(u),60000)});app.querySelectorAll('[data-resource-download]').forEach(b=>b.onclick=()=>{const f=resources(b.dataset.resourceDownload)[Number(b.dataset.index)];download(f.blob,f.name)})}
 
-function adminResourceControls(role){
- const files=resources(role);
- return (resourceButtons(role)||'<p>No uploaded resources.</p>')+`<div data-roadmap-controls="${esc(role)}"><input type="file" data-picker multiple hidden><button type="button" data-action="upload">Upload File</button> <label>Select file to edit or delete<select data-selection ${files.length?'':'disabled'}>${files.length?files.map((f,i)=>`<option value="${i}">${esc(f.name)}</option>`).join(''):'<option value="">No files uploaded</option>'}</select></label><button type="button" data-action="edit" ${files.length?'':'disabled'}>Edit File</button> <button type="button" data-action="delete" ${files.length?'':'disabled'}>Delete File</button></div>`;
-}
-function wireAdminResources(){
- app.querySelectorAll('[data-roadmap-controls]').forEach(panel=>{
- const role=panel.dataset.roadmapControls,picker=panel.querySelector('[data-picker]'),selection=panel.querySelector('[data-selection]');
- let mode='upload',index=0;
- async function update(action,chosen=[]){
- try{
- const records=await get(roadmapKey)||[],old=records.find(r=>r.name===role),files=[...(old?.files||[])];
- if(action==='upload')files.push(...chosen);
- else {if(!files[index])throw Error('Select an existing file');if(action==='edit')files[index]=chosen[0];else files.splice(index,1);}
- const entry={...old,name:role,steps:old?.steps||[],files};
- await put(roadmapKey,records.filter(r=>r.name!==role).concat(entry));location.reload();
- }catch(err){notice(err.message);}
- }
- panel.querySelector('[data-action="upload"]').onclick=()=>{mode='upload';picker.multiple=true;picker.value='';picker.click()};
- panel.querySelector('[data-action="edit"]').onclick=()=>{mode='edit';index=Number(selection.value);picker.multiple=false;picker.value='';picker.click()};
- panel.querySelector('[data-action="delete"]').onclick=()=>{index=Number(selection.value);if(confirm('Delete the selected learning file?'))update('delete')};
- picker.onchange=()=>{const chosen=Array.from(picker.files).map(f=>({name:f.name,blob:f}));if(chosen.length)update(mode,chosen)};
- });
-}
-function manageRoadmaps(){app.innerHTML=card('Add career or upload learning resources',`<form id="roadmapForm"><label>Existing career<select name="existing"><option value="">New career</option>${Object.keys(roles).map(r=>`<option>${esc(r)}</option>`).join('')}</select></label>${field('name','New career name','text',false)}${area('topics','Learning topics (one per line, required for new careers)')}<label>Learning files<input type="file" name="files" multiple></label><button>Save roadmap</button></form>`)+Object.keys(roles).map(r=>card(r,adminResourceControls(r))).join('');wireResources();wireAdminResources();bind('roadmapForm',async f=>{const name=f.get('existing')||f.get('name').trim(),steps=f.get('topics').split(/\r?\n/).map(s=>s.trim()).filter(Boolean);if(!name)throw Error('Enter a career name');if(!f.get('existing')&&Object.hasOwn(roles,name))throw Error('Select the existing career instead');if(!f.get('existing')&&!steps.length)throw Error('Enter learning topics');const old=custom.find(r=>r.name===name);const files=[...(old?.files||[]),...f.getAll('files').filter(x=>x.size).map(x=>({name:x.name,blob:x}))];const entry={name,steps:old?.steps||(!f.get('existing')?steps:[]),files};const next=custom.filter(r=>r.name!==name).concat(entry);await put(roadmapKey,next);location.reload()})}
-if(page==='admin-roadmaps')manageRoadmaps();
 const banner=(tag,title,desc)=>`<section class="hero"><small>${tag}</small><h2>${title}</h2><p>${desc}</p></section>`;
 const stats=(items)=>`<div class="grid stats">${items.map(([t,v,d])=>card(t,`<div class="metric">${v}</div><small>${d}</small>`)).join('')}</div>`;
 if(['admin','admin-placements'].includes(page))await admin();
